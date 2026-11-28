@@ -21,9 +21,7 @@
 - 🎓 **Teaching:** lecturer at Chernihiv Polytechnic — open Jupyter courses on electronics and MicroPython (from 2023)
 - 💼 **Private entrepreneur** (from 2023) · 📍 Chernihiv, Ukraine / Tallinn, Estonia
 
-<details>
-<summary><b>⭐ Featured projects</b></summary>
-<br>
+### ⭐ Featured projects
 
 | Project | What it is |
 |---|---|
@@ -39,5 +37,3 @@
 [Electronic Devices](https://github.com/vim4all/Lectures_Electronic_devices) ·
 [Radio Circuit Design](https://github.com/vim4all/Lectures_Schematics_of_radio_technical-devices_in_Ukrainian) ·
 [MicroPython for ESP32](https://github.com/vim4all/Lectures_MicroPython_for_ESP32)
-
-</details>
