@@ -36,11 +36,11 @@
 ### ✍️ Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [File managers with vim keys: vifm, ranger, yazi, Double Commander and VimCommander](https://vim4all.github.io/posts/File-managers-with-vim-keys/)
+- [What ate my Flash? Reading an STM32 linker map, with real numbers](https://vim4all.github.io/posts/STM32-what-ate-my-Flash/)
+- [VimCommander 0.4.1 is on PyPI: one command on Linux and macOS](https://vim4all.github.io/posts/VimCommander-on-PyPI/)
 - [STM32 project template in C: CubeMX, CMake and OpenOCD, on Linux and Windows](https://vim4all.github.io/posts/STM32-C-Template/)
 - [ESP32-S3 project template in C: build, flash and debug with ESP-IDF v6](https://vim4all.github.io/posts/ESP32-C-Template/)
-- [VimCommander 0.4: a two-pane file manager with vim keys, made for embedded work](https://vim4all.github.io/posts/VimCommander-file-manager-with-vim-keys/)
-- [Basic Pacman Commands on Arch Linux](https://vim4all.github.io/posts/Basic-Pacman-Commands-on-Arch-Linux/)
-- [Using an NTFS HDD in Proxmox with Jellyfin and Smart TV](https://vim4all.github.io/posts/Proxmox-Jellyfin-NTFS-mount/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [More posts on vim4all.github.io](https://vim4all.github.io)
