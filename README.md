@@ -26,11 +26,24 @@
 | Project | What it is |
 |---|---|
 | [VimCommander](https://github.com/vim4all/VimCommander) | Two-pane file manager driven with vim keys (Python, Qt) |
+| [STM32_C_Template](https://github.com/vim4all/STM32_C_Template) | STM32CubeMX + CMake template with dev container, flash and OpenOCD scripts |
 | [ESP32_C_Template](https://github.com/vim4all/ESP32_C_Template) | ESP-IDF template with dev container, flash and OpenOCD scripts |
 | [WeCharge](https://github.com/vim4all/WeCharge_startup_presentation) | Sensorless dynamic wireless charging for EVs — startup pitch |
 | [Obsidian widgets](https://github.com/vim4all/Obsidian_iphone_widget) | Daily-note widgets for [iPhone](https://github.com/vim4all/Obsidian_iphone_widget), [Windows](https://github.com/vim4all/Obsidian_windows_widget), [browser](https://github.com/vim4all/Obsidian_browser_widget) |
 | [EstLrn](https://github.com/vim4all/Estonian_learning_tool) | Learn Estonian from English or Ukrainian |
 | [Neovim config](https://github.com/vim4all/Neovim_lua_config) · [dotfiles](https://github.com/vim4all/dotfiles) | Lua Neovim for embedded C/C++; i3 + tmux workstation |
+
+### ✍️ Latest from the blog
+
+<!-- BLOG-POST-LIST:START -->
+- [STM32 project template in C: CubeMX, CMake and OpenOCD, on Linux and Windows](https://vim4all.github.io/posts/STM32-C-Template/)
+- [ESP32-S3 project template in C: build, flash and debug with ESP-IDF v6](https://vim4all.github.io/posts/ESP32-C-Template/)
+- [VimCommander 0.4: a two-pane file manager with vim keys, made for embedded work](https://vim4all.github.io/posts/VimCommander-file-manager-with-vim-keys/)
+- [Basic Pacman Commands on Arch Linux](https://vim4all.github.io/posts/Basic-Pacman-Commands-on-Arch-Linux/)
+- [Using an NTFS HDD in Proxmox with Jellyfin and Smart TV](https://vim4all.github.io/posts/Proxmox-Jellyfin-NTFS-mount/)
+<!-- BLOG-POST-LIST:END -->
+
+➡️ [More posts on vim4all.github.io](https://vim4all.github.io)
 
 **📚 Lecture courses (Ukrainian, Jupyter + Binder/Colab):**
 [Basics of Radio Electronics](https://github.com/vim4all/Lectures_Basics_of_radio_electronics_in_Ukrainian) ·
